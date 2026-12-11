@@ -402,6 +402,12 @@
       "display_heat": "25.2万",
       "followers_display": "3.1万",
       "status": "live"
+    },
+    {
+      "observed_at": "2026-12-11T03:57:10+00:00",
+      "display_heat": "9.2万",
+      "followers_display": "3.2万",
+      "status": "offline"
     }
   ]
 }
