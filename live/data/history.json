@@ -750,6 +750,12 @@
       "display_heat": "69.4万",
       "followers_display": "3.1万",
       "status": "live"
+    },
+    {
+      "observed_at": "2026-12-27T21:02:00+00:00",
+      "display_heat": "53.7万",
+      "followers_display": "3.1万",
+      "status": "offline"
     }
   ]
 }
